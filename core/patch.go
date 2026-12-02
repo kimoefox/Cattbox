@@ -14,6 +14,7 @@ import (
 
 	"github.com/dlclark/regexp2"
 	"github.com/metacubex/mihomo/common/orderedmap"
+	"github.com/metacubex/mihomo/common/utils"
 	"github.com/metacubex/mihomo/common/yaml"
 	"github.com/metacubex/mihomo/config"
 	LC "github.com/metacubex/mihomo/listener/config"
