@@ -231,6 +231,35 @@ jobs:
         if: matrix.platform == 'macos'
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
 
+      - name: Ensure unzip (Windows)
+        if: matrix.platform == 'windows' && !contains(matrix.os, 'arm')
+        shell: bash
+        run: |
+          if ! command -v unzip >/dev/null 2>&1; then
+            choco install unzip -y --no-progress || true
+            hash -r
+          fi
+          if ! command -v unzip >/dev/null 2>&1; then
+            mkdir -p "${RUNNER_TEMP}/bin"
+            cat > "${RUNNER_TEMP}/bin/unzip" <<'EOF'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          dest="."
+          archive=""
+          while [ $# -gt 0 ]; do
+            case "$1" in
+              -d) dest="$2"; shift 2 ;;
+              -*) shift ;;
+              *) archive="$1"; shift ;;
+            esac
+          done
+          mkdir -p "$dest"
+          /c/Windows/System32/tar.exe -xf "$(cygpath -w "$archive")" -C "$(cygpath -w "$dest")"
+          EOF
+            chmod +x "${RUNNER_TEMP}/bin/unzip"
+            echo "$(cygpath -w "${RUNNER_TEMP}/bin")" >> "${GITHUB_PATH}"
+          fi
+
       - name: Setup Flutter
         if: ${{ !contains(matrix.os, 'arm') }}
         uses: subosito/flutter-action@v2
