@@ -17,7 +17,6 @@
   <a href="#download">Download</a> &nbsp;·&nbsp;
   <a href="#faq">FAQ</a> &nbsp;·&nbsp;
   <a href="#developer-guide">Developer Guide</a> &nbsp;·&nbsp;
-  <a href="#support-and-recommendations">Support</a> &nbsp;·&nbsp;
   <a href="#acknowledgments">Acknowledgments</a>
 </p>
 
@@ -206,48 +205,6 @@ const Compatible_With_Bettbox = {
 ```
 
 </details>
-
-<br />
-
-<a id="support-and-recommendations"></a>
-## Support &amp; Recommendations
-
-### Recommended Services
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170" align="center" valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX">
-          <img src="https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/assets/banners/MaruCode.jpg" alt="MaruCode" width="150" />
-        </a>
-      </td>
-      <td valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX"><strong>MaruCode</strong></a> — Self-hosted API pool, pay-as-you-go with no top-up gimmicks. <strong>3K+ community group offering Codex (6.2 Astra Sol), Claude (Fable 5.2 Opus5.5), GPT Image 2.6, and more</strong> with WebSocket support and transparent pricing (Codex 0.04x, Claude 0.25x). <a href="https://api.muteki.site/register?aff=BETTBOX">Sign up</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-| Category | Provider | Highlights / Perks |
-| :--- | :--- | :--- |
-| **IEPL** | [BBXY](https://www.bbxy01.com/v2/register?code=c09R) | 32% off promo code: `bettbox68` ([Details](https://t.me/appshub_channel/381)) |
-| **Overseas Relay** | [Baoyun](https://xn--9kqw13a.com) | From ¥4 / 200GB · Quarterly ¥19 / 500GB · One-time data packs |
-| **Overseas Relay** | [Jiuyun](https://xn--sjque.com) | From ¥6 / 150GB · ¥9 / 300GB · Quarterly ¥18 / 200GB |
-| **Budget Direct** | [Liangxinyun](https://xn--9kqz23b19z.com/#/register?code=VTnrQYAj) · [Chuixueyun](https://xn--9kqs1lo79d.com/#/register?code=skKMTab7) · [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=AuCiXprV) | Starts from ¥2 / 100GB, great as a backup |
-
-> [!NOTE]
-> The links above are based on personal usage or Telegram community discussions and are affiliate links (the developer may receive a small commission). No warranty or guarantee is implied — please evaluate and choose at your own discretion
-
-### Sponsor Development
-
-If Bettbox has been helpful to you, consider supporting ongoing development via the referral links above or cryptocurrency:
-
-| Network | Address |
-| :--- | :--- |
-| **BNB Chain (BEP-20) / ETH (ERC-20) / Polygon** | `0xF8B1B39431013359D83F38a4e403087624618E67` |
-| **TRON (TRC-20)** | `TCkTtZfF2WrciZLaJj3e1aqrh3zdTnCkDa` |
-| **Bitcoin** | `bc1qu950cl6035qvllmzk6cfw3l30j2lg3cq9n6g6h` |
 
 <br />
 

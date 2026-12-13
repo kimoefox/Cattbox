@@ -17,7 +17,6 @@
   <a href="#download">Скачать</a> &nbsp;·&nbsp;
   <a href="#faq">FAQ</a> &nbsp;·&nbsp;
   <a href="#developer-guide">Для разработчиков</a> &nbsp;·&nbsp;
-  <a href="#support-and-recommendations">Поддержка</a> &nbsp;·&nbsp;
   <a href="#acknowledgments">Благодарности</a>
 </p>
 
@@ -206,48 +205,6 @@ const Compatible_With_Bettbox = {
 ```
 
 </details>
-
-<br />
-
-<a id="support-and-recommendations"></a>
-## Поддержка и рекомендации
-
-### Рекомендуемые сервисы
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170" align="center" valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX">
-          <img src="https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/assets/banners/MaruCode.jpg" alt="MaruCode" width="150" />
-        </a>
-      </td>
-      <td valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX"><strong>MaruCode</strong></a> — собственный пул API без маркетинговых схем пополнения (оплата по факту использования). <strong>Сообщество 3K+ пользователей, доступ к Codex (6.2 Astra Sol), Claude (Fable 5.2 Opus5.5), GPT Image 2.6 и другим моделям</strong>, поддержка WebSocket и прозрачные тарифы (Codex 0.04x, Claude 0.25x). <a href="https://api.muteki.site/register?aff=BETTBOX">Регистрация</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-| Тип | Сервис | Особенности / Бонусы |
-| :--- | :--- | :--- |
-| **IEPL** | [BBXY](https://www.bbxy01.com/v2/register?code=c09R) | Промокод на скидку 32%: `bettbox68` ([подробнее](https://t.me/appshub_channel/381)) |
-| **Зарубежный транзит** | [Baoyun](https://xn--9kqw13a.com) | От ¥4 за 200 ГБ · квартал ¥19 за 500 ГБ · разовые пакеты трафика |
-| **Зарубежный транзит** | [Jiuyun](https://xn--sjque.com) | От ¥6 за 150 ГБ · ¥9 за 300 ГБ · квартал ¥18 за 200 ГБ |
-| **Бюджетный прямой** | [Liangxinyun](https://xn--9kqz23b19z.com/#/register?code=VTnrQYAj) · [Chuixueyun](https://xn--9kqs1lo79d.com/#/register?code=skKMTab7) · [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=AuCiXprV) | От ¥2 за 100 ГБ, удобно в качестве резервного канала |
-
-> [!NOTE]
-> Ссылки выше основаны на личном опыте и обсуждениях в Telegram-сообществе и являются партнёрскими (разработчик может получить небольшую комиссию). Они не являются гарантией качества услуг — выбирайте осознанно
-
-### Спонсорская поддержка
-
-Если проект оказался вам полезен, вы можете поддержать разработку по ссылкам выше или криптовалютой:
-
-| Сеть | Адрес |
-| :--- | :--- |
-| **BNB Chain (BEP-20) / ETH (ERC-20) / Polygon** | `0xF8B1B39431013359D83F38a4e403087624618E67` |
-| **TRON (TRC-20)** | `TCkTtZfF2WrciZLaJj3e1aqrh3zdTnCkDa` |
-| **Bitcoin** | `bc1qu950cl6035qvllmzk6cfw3l30j2lg3cq9n6g6h` |
 
 <br />
 

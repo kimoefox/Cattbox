@@ -17,7 +17,6 @@
   <a href="#download">ダウンロード</a> &nbsp;·&nbsp;
   <a href="#faq">よくある質問</a> &nbsp;·&nbsp;
   <a href="#developer-guide">開発者ガイド</a> &nbsp;·&nbsp;
-  <a href="#support-and-recommendations">サポート・おすすめ</a> &nbsp;·&nbsp;
   <a href="#acknowledgments">謝辞</a>
 </p>
 
@@ -206,48 +205,6 @@ const Compatible_With_Bettbox = {
 ```
 
 </details>
-
-<br />
-
-<a id="support-and-recommendations"></a>
-## サポート・おすすめ
-
-### おすすめサービス
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170" align="center" valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX">
-          <img src="https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/assets/banners/MaruCode.jpg" alt="MaruCode" width="150" />
-        </a>
-      </td>
-      <td valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX"><strong>MaruCode</strong></a> — 自社運用アカウントプール・従量課金制の API サービス。<strong>3,000 名規模のコミュニティを擁し、Codex (6.2 Astra Sol)、Claude (Fable 5.2 Opus5.5)、GPT Image 2.6 など主要モデルを提供</strong>。WebSocket 対応・明朗価格（Codex 0.04x / Claude 0.25x）。<a href="https://api.muteki.site/register?aff=BETTBOX">新規登録</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-| 回線タイプ | サービス | 特徴・特典 |
-| :--- | :--- | :--- |
-| **IEPL 専用線** | [BBXY](https://www.bbxy01.com/v2/register?code=c09R) | 32% オフ専用クーポン：`bettbox68`（[詳細](https://t.me/appshub_channel/381)） |
-| **海外中継** | [Baoyun](https://xn--9kqw13a.com) | ¥4 / 200GB〜 · 四半期 ¥19 / 500GB · 買い切りプランあり |
-| **海外中継** | [Jiuyun](https://xn--sjque.com) | ¥6 / 150GB〜 · ¥9 / 300GB〜 · 四半期 ¥18 / 200GB |
-| **格安直結** | [Liangxinyun](https://xn--9kqz23b19z.com/#/register?code=VTnrQYAj) · [Chuixueyun](https://xn--9kqs1lo79d.com/#/register?code=skKMTab7) · [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=AuCiXprV) | 最安 ¥2 / 100GB〜、予備回線に最適 |
-
-> [!NOTE]
-> 上記リンクは個人利用または Telegram コミュニティでの紹介に基づくアフィリエイトリンクです（購入時に開発者へ少額の報酬が入る場合があります）。サービスの保証を意味するものではありませんので、ご自身の判断でご利用ください
-
-### 開発スポンサー
-
-本プロジェクトがお役に立ちましたら、上記リンクまたは以下の暗号資産アドレスよりご支援いただけます：
-
-| ネットワーク | アドレス |
-| :--- | :--- |
-| **BNB Chain (BEP-20) / ETH (ERC-20) / Polygon** | `0xF8B1B39431013359D83F38a4e403087624618E67` |
-| **TRON (TRC-20)** | `TCkTtZfF2WrciZLaJj3e1aqrh3zdTnCkDa` |
-| **Bitcoin** | `bc1qu950cl6035qvllmzk6cfw3l30j2lg3cq9n6g6h` |
 
 <br />
 

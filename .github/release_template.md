@@ -33,35 +33,6 @@
 ---
 </div>
 
-### 🛩️ 推荐服务
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170" align="center" valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX">
-          <img src="https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/assets/banners/MaruCode.jpg" alt="MaruCode" width="150" />
-        </a>
-      </td>
-      <td valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX"><strong>MaruCode</strong></a> 是一家偶尔做做慈善的小破站 API，自营号池，不搞充值营销套路，随用随冲，<strong>站内大群 3K 人，主要提供 Codex(6.2 Astra Sol)、Claude(Fable 5.2 Opus5.5)、GPT Image 2.6 等主流模型</strong>，支持 WebSocket 协议，明码标价（Codex 0.04x, Claude 0.25x），<a href="https://api.muteki.site/register?aff=BETTBOX">新用户注册</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-| 线路类型 | 推荐服务 | 亮点 / 专属福利 |
-| :--- | :--- | :--- |
-| **IEPL 专线** | [百变小樱](https://www.bbxy01.com/v2/register?code=c09R) | 专享 68 折优惠码：`bettbox68`（[相关介绍](https://t.me/appshub_channel/381)） |
-| **海外中转** | [宝云](https://xn--9kqw13a.com) | 4 元 200G 起 · 季付 19 元 500G · 多档一次性流量包 |
-| **海外中转** | [九云](https://xn--sjque.com) | 6 元 150G 起 · 9 元 300G 起 · 季付 18 元 200G |
-| **低价直连** | [良心云](https://xn--9kqz23b19z.com/#/register?code=VTnrQYAj) · [吹雪云](https://xn--9kqs1lo79d.com/#/register?code=skKMTab7) · [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=AuCiXprV) | 起步价最低 2 元 100G，比较适合备用 |
-
-> [!NOTE]
-> 以上链接基本为自用或 Telegram 群组讨论推荐，此处仅作 AFF 展示（通过链接购买第三方服务时，开发者可获得少量佣金支持），不代表对其服务作出承诺或保证，请自行甄别并合理选择
-
----
-
 ### 🐛 Feedback / 问题反馈
 
 > **Note / 提示：**

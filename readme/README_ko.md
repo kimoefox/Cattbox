@@ -17,7 +17,6 @@
   <a href="#download">다운로드</a> &nbsp;·&nbsp;
   <a href="#faq">자주 묻는 질문</a> &nbsp;·&nbsp;
   <a href="#developer-guide">개발자 가이드</a> &nbsp;·&nbsp;
-  <a href="#support-and-recommendations">후원 및 추천</a> &nbsp;·&nbsp;
   <a href="#acknowledgments">감사의 글</a>
 </p>
 
@@ -206,48 +205,6 @@ const Compatible_With_Bettbox = {
 ```
 
 </details>
-
-<br />
-
-<a id="support-and-recommendations"></a>
-## 후원 및 추천
-
-### 추천 서비스
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170" align="center" valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX">
-          <img src="https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/assets/banners/MaruCode.jpg" alt="MaruCode" width="150" />
-        </a>
-      </td>
-      <td valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX"><strong>MaruCode</strong></a> — 자체 운영 계정 풀, 충전 마케팅 없이 사용한 만큼 결제하는 API 서비스. <strong>3,000명 규모 커뮤니티 운영, Codex (6.2 Astra Sol), Claude (Fable 5.2 Opus5.5), GPT Image 2.6 등 주요 모델 제공</strong>, WebSocket 지원 및 투명한 요금제(Codex 0.04x, Claude 0.25x). <a href="https://api.muteki.site/register?aff=BETTBOX">신규 가입</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-| 회선 유형 | 추천 서비스 | 특징 / 혜택 |
-| :--- | :--- | :--- |
-| **IEPL 전용선** | [BBXY](https://www.bbxy01.com/v2/register?code=c09R) | 전용 32% 할인 코드: `bettbox68` ([상세 안내](https://t.me/appshub_channel/381)) |
-| **해외 중계** | [Baoyun](https://xn--9kqw13a.com) | ¥4 / 200GB부터 · 분기 ¥19 / 500GB · 일회성 트래픽 팩 지원 |
-| **해외 중계** | [Jiuyun](https://xn--sjque.com) | ¥6 / 150GB부터 · ¥9 / 300GB부터 · 분기 ¥18 / 200GB |
-| **저가 직결** | [Liangxinyun](https://xn--9kqz23b19z.com/#/register?code=VTnrQYAj) · [Chuixueyun](https://xn--9kqs1lo79d.com/#/register?code=skKMTab7) · [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=AuCiXprV) | 최저 ¥2 / 100GB부터, 예비용으로 적합 |
-
-> [!NOTE]
-> 위 링크는 개인 사용 경험 또는 Telegram 커뮤니티 논의를 바탕으로 한 제휴(AFF) 링크이며(구매 시 개발자에게 소정의 수수료가 지급될 수 있음), 제3자 서비스에 대한 보증을 의미하지 않으므로 직접 검토 후 선택해 주세요
-
-### 개발 후원
-
-이 프로젝트가 도움이 되셨다면 위 추천 링크 또는 아래 암호화폐 주소로 지속적인 개발을 후원해 주실 수 있습니다:
-
-| 네트워크 | 주소 |
-| :--- | :--- |
-| **BNB Chain (BEP-20) / ETH (ERC-20) / Polygon** | `0xF8B1B39431013359D83F38a4e403087624618E67` |
-| **TRON (TRC-20)** | `TCkTtZfF2WrciZLaJj3e1aqrh3zdTnCkDa` |
-| **Bitcoin** | `bc1qu950cl6035qvllmzk6cfw3l30j2lg3cq9n6g6h` |
 
 <br />
 

@@ -17,7 +17,6 @@
   <a href="#download">دانلود</a> &nbsp;·&nbsp;
   <a href="#faq">پرسش‌های متداول</a> &nbsp;·&nbsp;
   <a href="#developer-guide">راهنمای توسعه‌دهندگان</a> &nbsp;·&nbsp;
-  <a href="#support-and-recommendations">حمایت و پیشنهادها</a> &nbsp;·&nbsp;
   <a href="#acknowledgments">قدردانی</a>
 </p>
 
@@ -206,48 +205,6 @@ const Compatible_With_Bettbox = {
 ```
 
 </details>
-
-<br />
-
-<a id="support-and-recommendations"></a>
-## حمایت و پیشنهادها
-
-### سرویس‌های پیشنهادی
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170" align="center" valign="middle">
-        <a href="https://api.muteki.site/register?aff=BETTBOX">
-          <img src="https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/assets/banners/MaruCode.jpg" alt="MaruCode" width="150" />
-        </a>
-      </td>
-      <td valign="middle" dir="rtl">
-        <a href="https://api.muteki.site/register?aff=BETTBOX"><strong>MaruCode</strong></a> — سرویس API با استخر اختصاصی و پرداخت به‌اندازه مصرف بدون ترفند شارژ. <strong>گروه کاربری 3K+ نفر، ارائه مدل‌های Codex (6.2 Astra Sol)، Claude (Fable 5.2 Opus5.5)، GPT Image 2.6 و غیره</strong> با پشتیبانی از WebSocket و تعرفه شفاف (Codex 0.04x، Claude 0.25x). <a href="https://api.muteki.site/register?aff=BETTBOX">ثبت‌نام</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-| نوع | سرویس | ویژگی‌ها / تخفیف |
-| :--- | :--- | :--- |
-| **خط اختصاصی IEPL** | [BBXY](https://www.bbxy01.com/v2/register?code=c09R) | کد تخفیف ۳۲٪ اختصاصی: `bettbox68` ([جزئیات](https://t.me/appshub_channel/381)) |
-| **رله خارجی** | [Baoyun](https://xn--9kqw13a.com) | شروع از ¥4 برای ۲۰۰ گیگ · فصلی ¥19 برای ۵۰۰ گیگ · بسته‌های یک‌باره |
-| **رله خارجی** | [Jiuyun](https://xn--sjque.com) | شروع از ¥6 برای ۱۵۰ گیگ · ¥9 برای ۳۰۰ گیگ · فصلی ¥18 برای ۲۰۰ گیگ |
-| **مستقیم اقتصادی** | [Liangxinyun](https://xn--9kqz23b19z.com/#/register?code=VTnrQYAj) · [Chuixueyun](https://xn--9kqs1lo79d.com/#/register?code=skKMTab7) · [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=AuCiXprV) | شروع از ¥2 برای ۱۰۰ گیگ، مناسب به عنوان پشتیبان |
-
-> [!NOTE]
-> لینک‌های بالا بر اساس استفاده شخصی یا بحث‌های گروه تلگرام بوده و صرفاً لینک‌های همکاری در فروش (AFF) هستند؛ هیچ تعهد یا تضمینی نسبت به خدمات شخص ثالث وجود ندارد و انتخاب بر عهده کاربر است
-
-### حمایت مالی از توسعه
-
-اگر این پروژه برایتان مفید بوده است، می‌توانید از طریق لینک‌های بالا یا ارزهای دیجیتال زیر از ادامه توسعه حمایت کنید:
-
-| شبکه | آدرس |
-| :--- | :--- |
-| **BNB Chain (BEP-20) / ETH (ERC-20) / Polygon** | `0xF8B1B39431013359D83F38a4e403087624618E67` |
-| **TRON (TRC-20)** | `TCkTtZfF2WrciZLaJj3e1aqrh3zdTnCkDa` |
-| **Bitcoin** | `bc1qu950cl6035qvllmzk6cfw3l30j2lg3cq9n6g6h` |
 
 <br />
 
