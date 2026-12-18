@@ -20,6 +20,7 @@ import (
 	"github.com/metacubex/mihomo/adapter/provider"
 	"github.com/metacubex/mihomo/common/convert"
 	"github.com/metacubex/mihomo/common/structure"
+	"github.com/metacubex/mihomo/common/utils"
 	"github.com/metacubex/mihomo/common/yaml"
 	"github.com/metacubex/mihomo/component/age"
 	mihomoHttp "github.com/metacubex/mihomo/component/http"
@@ -32,6 +33,7 @@ type expandOptions struct {
 	ProvidersPath string
 	AgeSecretKey  string
 	Refresh       bool
+	Offline       bool
 }
 
 type providerProxyName struct {
@@ -185,6 +187,21 @@ func expandProxyProviders(raw *config.RawConfig, options expandOptions) error {
 	return nil
 }
 
+func countProviderProxies(providers map[string]map[string]any, options expandOptions) int {
+	decoder := structure.NewDecoder(structure.Option{TagName: "provider", WeaklyTypedInput: true})
+	count := 0
+	for _, mapping := range providers {
+		schema := &expandProviderSchema{}
+		if mapping == nil || decoder.Decode(mapping, schema) != nil {
+			continue
+		}
+		if proxies, err := loadProviderProxies(schema, options); err == nil {
+			count += len(proxies)
+		}
+	}
+	return count
+}
+
 func uniqueProxyName(name string, used map[string]bool) string {
 	candidate := name
 	for index := 2; used[candidate]; index++ {
@@ -231,6 +248,9 @@ func readProviderContent(schema *expandProviderSchema, options expandOptions) ([
 		return os.ReadFile(path)
 	}
 	cache := providerFilePath(options.ProvidersPath, "proxies", schema.URL)
+	if options.Offline {
+		return os.ReadFile(cache)
+	}
 	if !options.Refresh {
 		if buf, err := os.ReadFile(cache); err == nil && len(buf) > 0 {
 			if options.ProvidersPath != "" && !providerCacheFresh(cache, schema.Interval) {
@@ -356,7 +376,7 @@ func filterProviderProxies(mappings []map[string]any, schema *expandProviderSche
 	var excludeFilters []*regexp2.Regexp
 	if schema.ExcludeFilter != "" {
 		for pattern := range strings.SplitSeq(schema.ExcludeFilter, "`") {
-			reg, err := compileRegexp(pattern, regexp2.None)
+			reg, err := utils.CompileRegexp(pattern, regexp2.None)
 			if err != nil {
 				return nil, fmt.Errorf("invalid excludeFilter regex: %w", err)
 			}
@@ -365,7 +385,7 @@ func filterProviderProxies(mappings []map[string]any, schema *expandProviderSche
 	}
 	var filters []*regexp2.Regexp
 	for pattern := range strings.SplitSeq(schema.Filter, "`") {
-		reg, err := compileRegexp(pattern, regexp2.None)
+		reg, err := utils.CompileRegexp(pattern, regexp2.None)
 		if err != nil {
 			return nil, fmt.Errorf("invalid filter regex: %w", err)
 		}

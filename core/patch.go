@@ -472,7 +472,7 @@ func patchProxyGroups(raw *config.RawConfig, params *PatchParams) bool {
 	if raw.ProxyGroup != nil && (filter != "" || params.HealthCheckTimeout != defaultHealthCheckTimeout) {
 		var filterRegex *regexp2.Regexp
 		if filter != "" {
-			filterRegex, _ = compileRegexp(filter, regexp2.ECMAScript)
+			filterRegex, _ = utils.CompileRegexp(filter, regexp2.ECMAScript)
 		}
 		var protected map[string]bool
 		var excluded map[string]bool
