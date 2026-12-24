@@ -46,15 +46,15 @@
     <td width="50%" valign="top">
       <p><strong>性能稳定，开箱即用</strong></p>
       <ul>
-        <li>完善的预置权限处理、TUN 模式与托管分流，安装后即可投入使用</li>
-        <li>深度优化内存与功耗：移动端支持原生冷启动、Doze 休眠与智能自动启停；桌面端常驻低占用</li>
-        <li>配置解析与校验直通内核侧不阻塞界面，配合极端网络边界容错与双重校验，适合长期稳定运行</li>
+        <li>完善的独家桌面端预置权限处理、TUN 稳定性与托管分流模式，安装后即可投入使用</li>
+        <li>深度优化内存与功耗：移动端高效单进程架构、Doze 休眠与智能自动启停，桌面端常驻低占用</li>
+        <li>配置解析与校验直通内核，不阻塞界面，配合极端网络边界容错与双重校验，适合长期稳定运行</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <p><strong>多端同步，高度定制</strong></p>
       <ul>
-        <li>支持 WebDAV 多端加密备份同步、多配置合并与可视化参数/节点/规则编辑，改动即时生效</li>
+        <li>支持 WebDAV 多端加密备份同步、订阅合并与可视化参数规则编辑，改动即时生效</li>
         <li>动态组合变化的模块化首页 Widget，搭配全平台桌面托盘代理组控制与全局快捷键</li>
         <li>支持 Material 3 动态取色、纯黑模式、自定义壁纸/图标/标题，以及多种测速动效</li>
       </ul>
@@ -64,17 +64,17 @@
     <td width="50%" valign="top">
       <p><strong>全能工具与脚本扩展</strong></p>
       <ul>
-        <li>首个内置独家规则查询、流媒体解锁检测、网络测速、DNS 追踪、路由诊断、STUN/NAT 检测、iPerf3等</li>
+        <li>首个内置独家规则查询、网络测速、DNS 追踪、路由诊断、STUN/NAT 检测、iPerf3 等</li>
         <li>集成 Rust 驱动的高性能 <code>Code_forge</code> 编辑器与高性能脚本引擎，流畅处理大型配置文件</li>
-        <li>支持外置 JavaScript 覆写脚本自动<a href="#script-ui">联动图形化开关</a>，兼顾高阶定制与便捷</li>
+        <li>首个支持外置 JavaScript 覆写脚本自动<a href="#script-ui">联动 UI 图形化开关</a>，兼顾高阶定制与日常易用</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <p><strong>平台生态与安全溯源</strong></p>
       <ul>
-        <li>桌面端原生支持 ARM64，同时维护旧硬件 <code>Compatible</code> 兼容版；Android TV 完整大屏适配并支持扫码导入配置</li>
-        <li>内核紧跟 Mihomo 主线，支持 Age 加密配置保护；全部平台仅申请最小权限，无广告、同时保持零后台数据收集</li>
-        <li>CI/CD 全自动构建公开可审计，已通过 <a href="https://signpath.org/projects/bettbox/">SignPath</a> 开源安全审核，Windows 端提供数字签名认证</li>
+        <li>桌面端原生支持 ARM64，同时维护旧硬件 <code>Compatible</code> 兼容版；Android TV 完整大屏适配支持扫码导入配置</li>
+        <li>内核紧跟 Mihomo 主线，支持 Age 加密配置保护；全平台仅申请最小权限，无广告、同时保持零后台数据收集</li>
+        <li>GitHub CI/CD 全自动构建公开可审计，当前已通过 <a href="https://signpath.org/projects/bettbox/">SignPath</a> 开源安全审核，Windows 端提供数字签名认证</li>
       </ul>
     </td>
   </tr>
