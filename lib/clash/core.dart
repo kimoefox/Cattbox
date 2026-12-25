@@ -73,6 +73,17 @@ class ClashCore {
     return clashInterface.preload();
   }
 
+  static DateTime? _bundledBuildDate() {
+    final build = globalState.packageInfo.buildNumber;
+    if (build.length < 8) return null;
+    final year = int.tryParse(build.substring(0, 4));
+    final month = int.tryParse(build.substring(4, 6));
+    final day = int.tryParse(build.substring(6, 8));
+    if (year == null || month == null || day == null) return null;
+    if (month < 1 || month > 12 || day < 1 || day > 31) return null;
+    return DateTime.utc(year, month, day);
+  }
+
   static Future<void> initGeo() async {
     final homePath = await appPath.homeDirPath;
     final homeDir = Directory(homePath);
@@ -80,12 +91,33 @@ class ClashCore {
       await homeDir.create(recursive: true);
     }
     const geoFileNameList = [mmdbFileName, geoSiteFileName, asnFileName];
+    final bundledDate = _bundledBuildDate();
     try {
       for (final geoFileName in geoFileNameList) {
         final geoFile = File(join(homePath, geoFileName));
-        if (await geoFile.exists()) continue;
-        final data = await rootBundle.load('assets/data/$geoFileName');
-        await geoFile.writeAsBytes(data.buffer.asUint8List(), flush: true);
+        final exists = await geoFile.exists();
+        if (exists) {
+          if (bundledDate == null) continue;
+          final modified = await geoFile.lastModified();
+          if (!modified.toUtc().isBefore(bundledDate)) continue;
+        }
+        final tempFile = File(
+          '${geoFile.path}.${DateTime.now().microsecondsSinceEpoch}.tmp',
+        );
+        try {
+          final data = await rootBundle.load('assets/data/$geoFileName');
+          await tempFile.writeAsBytes(data.buffer.asUint8List(), flush: true);
+          await tempFile.rename(geoFile.path);
+        } catch (e) {
+          if (!exists) rethrow;
+          commonPrint.warn('Refresh $geoFileName failed: $e');
+        } finally {
+          if (await tempFile.exists()) {
+            try {
+              await tempFile.delete();
+            } catch (_) {}
+          }
+        }
       }
       await syncBundleMRS(homePath);
     } catch (e) {
